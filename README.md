@@ -6,8 +6,7 @@ An interactive Power BI dashboard that analyses mobile phone sales across brands
 
 ## 📊 Dashboard Preview
 
-![Mobile Sales Dashboard](<img width="902" height="502" alt="MOBILE_SALES" src="https://github.com/user-attachments/assets/09353231-0b02-4798-8b9d-ccfffd91c5b0" />
-)
+![Mobile Sales Dashboard]( )
 
 ---
 
