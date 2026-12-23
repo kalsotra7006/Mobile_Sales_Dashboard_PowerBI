@@ -69,11 +69,7 @@ Total Sales   = SUM(mobile_sales[Net Sales])
 Total Cost    = SUM(mobile_sales[Total Cost])
 Total Profit  = SUM(mobile_sales[Profit])
 Profit Margin % = DIVIDE([Total Profit], [Total Sales])
-```
 
-> Profit margin is calculated as total profit ÷ total sales, not as an average of row-level margins, so large sales are weighted correctly.
-
----
 
 ## 🗄️ SQL (Supporting)
 
