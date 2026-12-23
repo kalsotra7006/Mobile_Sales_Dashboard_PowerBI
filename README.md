@@ -70,7 +70,7 @@ Total Cost    = SUM(mobile_sales[Total Cost])
 Total Profit  = SUM(mobile_sales[Profit])
 Profit Margin % = DIVIDE([Total Profit], [Total Sales])
 
-
+```
 ## 🗄️ SQL (Supporting)
 
 I used basic MySQL queries (filtering, `GROUP BY`, `SUM`, return rate by brand) to cross-check the dashboard numbers. The main work is in Power BI.
